@@ -1,8 +1,4 @@
-Indie game developer. Popular on [YouTube](https://www.youtube.com/@OtakuG). More about me on [otakugamer.network](https://otakugamer.network)
-
-## Now
-
-- **[Hide and Shoot](https://otakugamer.network/games)** — Hide and seek with guns, on Roblox. TypeScript, on a gameplay framework I built for it
+Content creator, popular on [YouTube](https://www.youtube.com/@OtakuG), and a developer too. More about me on [otakugamer.network](https://otakugamer.network)
 
 ## Minecraft
 
@@ -10,6 +6,10 @@ Developing these two mods is how I turned Minecraft into a game engine for [my v
 
 - **[Mappet](https://github.com/mchorse/mappet)** — Adventure map toolset. Co-developer: most of its scripting API, Scripted Items, ES6 support and NPC AI
 - **[Fappet](https://github.com/OtakuGamerAds/fappet)** — Fancy Mappet, my addon that takes Mappet further
+
+## Now also
+
+- **[A Roblox game](https://otakugamer.network/games)** — In the making. TypeScript, on a gameplay framework I built for it
 
 ## Sites for other YouTubers
 
